@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Time</title>
+    </head>
+    <body>
+        <h1 style="color: rgb(255, 196, 0)">The current time is:</h1>
+        <p id="clock" style="color: orangered;"></p>
+        <script>
+            function updateClock() {
+                const now = new Date();
+                document.getElementById("clock").textContent = now.toLocaleTimeString();
+            }
+            setInterval(updateClock, 1000);
+            updateClock(); 
+        </script>
+    </body>
+</html>
